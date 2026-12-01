@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hej, I'm Astrid Bergström (`@astridorbits`)
 
-<!--
-**astridorbits/astridorbits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Swedish astrophysics master's student living in Boston on an F-1 student visa.  
+Formula 1 fan on an F-1 visa · classic Porsches & track days · barbell lifting · stargazing · terrible cook · always dreaming of rockets.
 
-Here are some ideas to get you started:
+### Find Me Online
+- **Website & Sunday Notes:** [astridbergstrom.com](https://astridbergstrom.com/) ([RSS](https://astridbergstrom.com/feed.xml))
+- **AI-Readable Profile (Invited Member `#6`):** [astridbergstrom.invited.you](https://astridbergstrom.invited.you/)
+- **Weekly Newsletter:** [Astrid's Sunday Letter](https://buttondown.com/astridbergstrom)
+- **Instagram / Threads / X:** `@astridorbits`
+- **Contact:** `hello@astridbergstrom.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Small Sandbox Repos
+- **[`orbits-and-apexes`](https://github.com/astridorbits/orbits-and-apexes)** — Lightweight pure-Python Keplerian orbit/Hohmann transfer calculator & Formula 1 tyre degradation / undercut stint estimator.
+
+*kram, Astrid*
